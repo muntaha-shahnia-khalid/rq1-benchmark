@@ -1,0 +1,11 @@
+tool,depth_fifth,median_reads,n,rate
+signal_threshold,1,3275.5,1008,0.04265873015873016
+signal_threshold,2,5307.0,1008,0.040674603174603176
+signal_threshold,3,7518.0,1008,0.03373015873015873
+signal_threshold,4,10440.5,1008,0.016865079365079364
+signal_threshold,5,16253.0,1008,0.010912698412698412
+infercnvpy_cluster,1,3275.5,1008,0.0
+infercnvpy_cluster,2,5307.0,1008,0.0
+infercnvpy_cluster,3,7518.0,1008,0.0
+infercnvpy_cluster,4,10440.5,1008,0.0
+infercnvpy_cluster,5,16253.0,1008,0.0
