@@ -1,0 +1,2 @@
+tool,n_cells,n_called,formula,OR per +0.25 dosage,OR per +0.25 dosage CI,p per +0.25 dosage,OR per extra arm,OR per extra arm CI,p per extra arm,OR per 10x more reads,OR per 10x more reads CI,p per 10x more reads
+copykat,1110,671,called ~ dosage_q + n_arms + log10_reads + C(donor),0.9686356990908472,0.86-1.09,0.5938872436335165,0.9870457394598706,0.88-1.11,0.8280313337660561,2.708247020986096,1.55-4.72,0.0004375613631276637
