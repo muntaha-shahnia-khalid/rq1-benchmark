@@ -1,0 +1,3 @@
+tool,n_cells,n_called,formula,OR per +0.25 dosage,OR per +0.25 dosage CI,p per +0.25 dosage,OR per extra arm,OR per extra arm CI,p per extra arm,OR per 10x more reads,OR per 10x more reads CI,p per 10x more reads,note
+infercnvpy_cluster,4030,482,called ~ dosage_q + n_arms + log10_reads + C(donor),0.9520920913793925,0.86-1.05,0.34219225756657545,0.9563442222318375,0.86-1.06,0.39747823510057534,215.32954238687324,124.90-371.23,2.8825079254158784e-83,possible separation: interpret with care
+signal_threshold,4030,656,called ~ dosage_q + n_arms + log10_reads + C(donor),1.5027861265555646,1.36-1.67,6.963817885032484e-15,1.2175534364882827,1.10-1.35,0.0001270364675668197,11182.29286209856,5573.95-22433.57,8.631951667776836e-152,
