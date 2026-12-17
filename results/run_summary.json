@@ -2,7 +2,7 @@
   "version": "0.1.0",
   "args": {
     "input": "data/reed2024_selected_30533.h5ad",
-    "out": "/home/claude/fx/small_A_3k",
+    "out": "/home/claude/fx/small_B_3k",
     "donor_key": "donor_id",
     "celltype_key": "cell_type",
     "assay_key": "assay",
@@ -25,7 +25,7 @@
     "max_luminal": 600,
     "max_reference": 300,
     "max_other": 100,
-    "luminal_reference": 0,
+    "luminal_reference": 150,
     "max_mixtures": null,
     "tools": "signal_threshold,infercnvpy_cluster",
     "rscript": "Rscript",
@@ -49,14 +49,14 @@
   "n_fake_cells": 1440,
   "n_base_cells": 1440,
   "n_mixtures": 80,
-  "runtime_min": 1.1,
+  "runtime_min": 1.2,
   "checks": {
     "simulator: all ratios within 0.1 of expected": true,
-    "gain: Spearman rho(dosage, shift)": 0.508,
-    "gain: right sign at top dosage": 0.962,
-    "loss: Spearman rho(dosage, shift)": -0.465,
-    "loss: right sign at top dosage": 0.951,
+    "gain: Spearman rho(dosage, shift)": 0.507,
+    "gain: right sign at top dosage": 0.976,
+    "loss: Spearman rho(dosage, shift)": -0.456,
+    "loss: right sign at top dosage": 0.929,
     "PASS: spike-in visible to inference": true,
-    "controls: all tools pass": false
+    "controls: all tools pass": true
   }
 }
