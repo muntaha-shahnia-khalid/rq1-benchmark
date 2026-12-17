@@ -1,0 +1,5 @@
+tool,group,n,called,rate
+infercnvpy_cluster,held-out reference,7200,0.0,0.0
+infercnvpy_cluster,real luminal,46560,93.0,0.001997422680412371
+signal_threshold,held-out reference,7200,35.0,0.004861111111111111
+signal_threshold,real luminal,46560,1958.0,0.042053264604811
