@@ -1,0 +1,11 @@
+source,setting,caller,group,percent
+"report v3.2, 25 Nov 2026 run, not reproducible",A,copykat,real luminal,78
+"report v3.2, 25 Nov 2026 run, not reproducible",A,scevan,real luminal,90
+"report v3.2, 25 Nov 2026 run, not reproducible",B,copykat,real luminal,58
+"report v3.2, 25 Nov 2026 run, not reproducible",B,scevan,real luminal,84
+"report v3.2, 25 Nov 2026 run, not reproducible",A,copykat,unchanged copies,76.8
+"report v3.2, 25 Nov 2026 run, not reproducible",A,scevan,unchanged copies,93.8
+"report v3.2, 25 Nov 2026 run, not reproducible",B,copykat,unchanged copies,59.4
+"report v3.2, 25 Nov 2026 run, not reproducible",B,scevan,unchanged copies,80.2
+"report v3.2, 25 Nov 2026 run, not reproducible",B,copykat,held-out reference,22.1
+"report v3.2, 25 Nov 2026 run, not reproducible",B,scevan,held-out reference,30.1
