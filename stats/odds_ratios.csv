@@ -1,0 +1,9 @@
+run,caller,per_arm,per_0.25_dose,per_10x_reads,interaction,burden
+A_full,signal_threshold,1.16 (1.06-1.28),1.50 (1.36-1.65),165544.15 (75196.13-364445.17),1.11 (1.02-1.21),1.53 (1.39-1.69)
+A_full,infercnvpy_cluster,1.00 (0.92-1.09),0.99 (0.91-1.08),830.63 (495.92-1391.24),0.96 (0.89-1.04),0.98 (0.89-1.07)
+A_3k,signal_threshold,1.25 (1.12-1.39),1.39 (1.25-1.56),0.68 (0.46-0.98),1.25 (1.13-1.39),1.55 (1.39-1.73)
+A_3k,infercnvpy_cluster,not estimable (no calls),not estimable (no calls),not estimable (no calls),not estimable (no calls),not estimable (no calls)
+B_full,signal_threshold,1.56 (1.26-1.94),2.66 (2.11-3.35),27185.88 (8080.34-91465.44),0.90 (0.72-1.13),2.31 (1.91-2.80)
+B_full,infercnvpy_cluster,0.44 (0.28-0.69),1.56 (1.00-2.44),1031549.27 (23082.58-46099440.20),0.77 (0.55-1.09),0.77 (0.53-1.13)
+B_3k,signal_threshold,1.26 (1.06-1.51),1.46 (1.21-1.76),0.35 (0.22-0.56),1.35 (1.14-1.59),1.62 (1.36-1.92)
+B_3k,infercnvpy_cluster,not estimable (no calls),not estimable (no calls),not estimable (no calls),not estimable (no calls),not estimable (no calls)
