@@ -1,0 +1,5 @@
+T1 True
+T2 True
+T3 False
+T4 True
+PARTLY REPEATS

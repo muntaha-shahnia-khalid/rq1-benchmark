@@ -1,0 +1,2 @@
+tool,n_cells,n_called,n_base_cells,n_donors,rate,ci_low,ci_high
+copykat,104,100,104,9,0.9615384615384616,0.8952380952380953,1.0

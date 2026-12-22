@@ -1,0 +1,97 @@
+tool,scenario,events,n_arms,dosage,n_cells,n_called,n_base_cells,n_donors,rate,ci_low,ci_high
+infercnvpy_cluster,healthy1_1,10q-,1,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_1,10q-,1,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_1,10q-,1,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_1,10q-,1,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_2,16q-,1,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_2,16q-,1,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_2,16q-,1,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_2,16q-,1,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_3,22q-,1,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_3,22q-,1,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_3,22q-,1,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy1_3,22q-,1,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_1,"1q+, 3p-",2,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_1,"1q+, 3p-",2,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_1,"1q+, 3p-",2,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_1,"1q+, 3p-",2,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_2,"1q+, 7q-",2,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_2,"1q+, 7q-",2,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_2,"1q+, 7q-",2,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_2,"1q+, 7q-",2,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_3,"16q-, 22q-",2,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_3,"16q-, 22q-",2,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_3,"16q-, 22q-",2,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy2_3,"16q-, 22q-",2,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_1,"3p-, 7q-, 10q-",3,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_1,"3p-, 7q-, 10q-",3,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_1,"3p-, 7q-, 10q-",3,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_1,"3p-, 7q-, 10q-",3,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_2,"3p-, 7q-, 16q-",3,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_2,"3p-, 7q-, 16q-",3,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_2,"3p-, 7q-, 16q-",3,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_2,"3p-, 7q-, 16q-",3,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_3,"7q-, 10q-, 22q-",3,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_3,"7q-, 10q-, 22q-",3,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_3,"7q-, 10q-, 22q-",3,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy3_3,"7q-, 10q-, 22q-",3,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_1,"1q+, 7q-, 16q-, 22q-",4,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_1,"1q+, 7q-, 16q-, 22q-",4,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_1,"1q+, 7q-, 16q-, 22q-",4,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_1,"1q+, 7q-, 16q-, 22q-",4,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_2,"1q+, 10q-, 16q-, 22q-",4,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_2,"1q+, 10q-, 16q-, 22q-",4,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_2,"1q+, 10q-, 16q-, 22q-",4,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_2,"1q+, 10q-, 16q-, 22q-",4,1.0,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_3,"7q-, 10q-, 16q-, 22q-",4,0.25,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_3,"7q-, 10q-, 16q-, 22q-",4,0.5,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_3,"7q-, 10q-, 16q-, 22q-",4,0.75,27,0,27,9,0.0,0.0,0.0
+infercnvpy_cluster,healthy4_3,"7q-, 10q-, 16q-, 22q-",4,1.0,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy1_1,10q-,1,0.25,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy1_1,10q-,1,0.5,27,1,27,9,0.037037037037037035,0.0,0.18181818181818182
+signal_threshold,healthy1_1,10q-,1,0.75,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy1_1,10q-,1,1.0,27,1,27,9,0.037037037037037035,0.0,0.18528528528528473
+signal_threshold,healthy1_2,16q-,1,0.25,27,1,27,9,0.037037037037037035,0.0,0.17402950310558943
+signal_threshold,healthy1_2,16q-,1,0.5,27,1,27,9,0.037037037037037035,0.0,0.16
+signal_threshold,healthy1_2,16q-,1,0.75,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy1_2,16q-,1,1.0,27,1,27,9,0.037037037037037035,0.0,0.16666666666666666
+signal_threshold,healthy1_3,22q-,1,0.25,27,1,27,9,0.037037037037037035,0.0,0.16666666666666666
+signal_threshold,healthy1_3,22q-,1,0.5,27,3,27,9,0.1111111111111111,0.0,0.2917279411764703
+signal_threshold,healthy1_3,22q-,1,0.75,27,3,27,9,0.1111111111111111,0.0,0.34615384615384615
+signal_threshold,healthy1_3,22q-,1,1.0,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy2_1,"1q+, 3p-",2,0.25,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy2_1,"1q+, 3p-",2,0.5,27,1,27,9,0.037037037037037035,0.0,0.1724512743628184
+signal_threshold,healthy2_1,"1q+, 3p-",2,0.75,27,1,27,9,0.037037037037037035,0.0,0.16227477477477417
+signal_threshold,healthy2_1,"1q+, 3p-",2,1.0,27,1,27,9,0.037037037037037035,0.0,0.16666666666666666
+signal_threshold,healthy2_2,"1q+, 7q-",2,0.25,27,1,27,9,0.037037037037037035,0.0,0.17142857142857143
+signal_threshold,healthy2_2,"1q+, 7q-",2,0.5,27,2,27,9,0.07407407407407407,0.0,0.23076923076923078
+signal_threshold,healthy2_2,"1q+, 7q-",2,0.75,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy2_2,"1q+, 7q-",2,1.0,27,2,27,9,0.07407407407407407,0.0,0.25
+signal_threshold,healthy2_3,"16q-, 22q-",2,0.25,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy2_3,"16q-, 22q-",2,0.5,27,1,27,9,0.037037037037037035,0.0,0.1724512743628184
+signal_threshold,healthy2_3,"16q-, 22q-",2,0.75,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy2_3,"16q-, 22q-",2,1.0,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy3_1,"3p-, 7q-, 10q-",3,0.25,27,3,27,9,0.1111111111111111,0.0,0.2857142857142857
+signal_threshold,healthy3_1,"3p-, 7q-, 10q-",3,0.5,27,1,27,9,0.037037037037037035,0.0,0.1724137931034483
+signal_threshold,healthy3_1,"3p-, 7q-, 10q-",3,0.75,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy3_1,"3p-, 7q-, 10q-",3,1.0,27,1,27,9,0.037037037037037035,0.0,0.16131211857018296
+signal_threshold,healthy3_2,"3p-, 7q-, 16q-",3,0.25,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy3_2,"3p-, 7q-, 16q-",3,0.5,27,1,27,9,0.037037037037037035,0.0,0.16666666666666666
+signal_threshold,healthy3_2,"3p-, 7q-, 16q-",3,0.75,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy3_2,"3p-, 7q-, 16q-",3,1.0,27,1,27,9,0.037037037037037035,0.0,0.16666666666666666
+signal_threshold,healthy3_3,"7q-, 10q-, 22q-",3,0.25,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy3_3,"7q-, 10q-, 22q-",3,0.5,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy3_3,"7q-, 10q-, 22q-",3,0.75,27,2,27,9,0.07407407407407407,0.0,0.25
+signal_threshold,healthy3_3,"7q-, 10q-, 22q-",3,1.0,27,2,27,9,0.07407407407407407,0.0,0.23076923076923078
+signal_threshold,healthy4_1,"1q+, 7q-, 16q-, 22q-",4,0.25,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy4_1,"1q+, 7q-, 16q-, 22q-",4,0.5,27,1,27,9,0.037037037037037035,0.0,0.17647058823529413
+signal_threshold,healthy4_1,"1q+, 7q-, 16q-, 22q-",4,0.75,27,3,27,9,0.1111111111111111,0.0,0.29638888888888837
+signal_threshold,healthy4_1,"1q+, 7q-, 16q-, 22q-",4,1.0,27,3,27,9,0.1111111111111111,0.0,0.29417211328976006
+signal_threshold,healthy4_2,"1q+, 10q-, 16q-, 22q-",4,0.25,27,1,27,9,0.037037037037037035,0.0,0.17391304347826086
+signal_threshold,healthy4_2,"1q+, 10q-, 16q-, 22q-",4,0.5,27,1,27,9,0.037037037037037035,0.0,0.15789473684210525
+signal_threshold,healthy4_2,"1q+, 10q-, 16q-, 22q-",4,0.75,27,2,27,9,0.07407407407407407,0.0,0.24140543364681283
+signal_threshold,healthy4_2,"1q+, 10q-, 16q-, 22q-",4,1.0,27,2,27,9,0.07407407407407407,0.0,0.230833333333333
+signal_threshold,healthy4_3,"7q-, 10q-, 16q-, 22q-",4,0.25,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy4_3,"7q-, 10q-, 16q-, 22q-",4,0.5,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy4_3,"7q-, 10q-, 16q-, 22q-",4,0.75,27,0,27,9,0.0,0.0,0.0
+signal_threshold,healthy4_3,"7q-, 10q-, 16q-, 22q-",4,1.0,27,6,27,9,0.2222222222222222,0.038461538461538464,0.4642857142857143

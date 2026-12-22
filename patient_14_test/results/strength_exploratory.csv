@@ -1,0 +1,9 @@
+tumour,setting,signal_found,scevan_false,scevan_found,copykat_false,copykat_found,inferCNV_high
+P6,other lab,70.4,0.0,99.8,20.0,91.5,51.5
+P6,same lab,53.6,0.0,98.4,6.3,89.2,51.5
+P12,other lab,43.8,0.3,98.5,73.0,99.1,80.9
+P12,same lab,19.0,18.6,98.2,80.8,99.0,80.9
+P13,other lab,19.5,0.2,88.3,70.6,82.1,88.9
+P13,same lab,7.7,0.1,87.6,66.0,73.6,88.9
+P9,same patient,85.4,0.0,95.7,0.0,95.0,91.3
+P14-2,same patient,50.1,24.8,50.2,97.8,97.8,32.1

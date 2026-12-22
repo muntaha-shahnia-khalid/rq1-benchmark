@@ -1,0 +1,9 @@
+{
+  "simulator: all ratios within 0.1 of expected": true,
+  "gain: Spearman rho(dosage, shift)": 0.628,
+  "gain: right sign at top dosage": 0.991,
+  "loss: Spearman rho(dosage, shift)": -0.591,
+  "loss: right sign at top dosage": 0.974,
+  "PASS: spike-in visible to inference": true,
+  "controls: all tools pass": false
+}

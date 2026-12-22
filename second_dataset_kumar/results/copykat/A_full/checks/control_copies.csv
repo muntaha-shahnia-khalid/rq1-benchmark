@@ -1,0 +1,2 @@
+tool,n_cells,rate,ci_low,ci_high,real_luminal_rate,heldout_reference_rate,PASS
+copykat,104,0.9423076923076923,0.8475824175824176,1.0,0.9366406143940422,0.022386058981233244,False

@@ -1,0 +1,2 @@
+tool,n_cells,n_called,formula,OR per +0.25 dosage,OR per +0.25 dosage CI,p per +0.25 dosage,OR per extra arm,OR per extra arm CI,p per extra arm,OR per 10x more reads,OR per 10x more reads CI,p per 10x more reads,note
+scevan,1277,1222,called ~ dosage_q + n_arms + log10_reads + C(donor),1.6361674987421204,1.13-2.37,0.009065967797777122,1.0734606004364309,0.71-1.61,0.7337003006768965,235782.15792224178,23995.11-2316856.38,2.65765662423959e-26,possible separation: interpret with care

@@ -1,0 +1,2 @@
+tool,n_cells,rate,ci_low,ci_high,real_luminal_rate,heldout_reference_rate,PASS
+scevan,103,0.8446601941747572,0.7019230769230769,0.9611650485436893,0.8513328106624853,0.14425395124564694,False
