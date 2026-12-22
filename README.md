@@ -2,6 +2,10 @@
 
 How often do four copy-number callers label healthy breast luminal cells malignant?
 
+## Main result
+
+With an immune and stromal reference, infercnvpy-based callers falsely called 13–24% of healthy luminal cells malignant at full depth, falling to 0–6% after thinning to 3,000 reads. CopyKAT and SCEVAN falsely called 82–95% regardless of depth.
+
 ## Set up
 1. Python 3.13: `pip install -r requirements.txt`
 2. R 4.4.3 from conda: `micromamba create -n r --file environment_r.txt` (exact builds, Linux x86-64)
